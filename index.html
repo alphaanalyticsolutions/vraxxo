@@ -1,0 +1,913 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>V Raxxo India</title>
+<meta name="claude:search" content="Corporate website for V Raxxo India, a New Delhi institutional procurement and trading company. Browse 26 product categories across three divisions (education, healthcare, IT and general trade), read about procurement channels, quality process and Pan-India logistics, and prepare a request for quotation. Similar to a B2B or government supplier catalogue site.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+<style>
+/* Layout: sticky white header, full-bleed navy hero with scene, then alternating light/white bands in a 1200px container; navy footer. Hash-routed pages. */
+:root{
+  --bg:#ffffff; --surface:#ffffff; --tint:#eaf2fb; --tint2:#f4f8fd; --ink:#0d2147; --muted:#4f5f7a; --line:#d6e2f2;
+  --navy:#0b2a5b; --navy2:#123a7a; --blue:#1d5fb4; --amber:#f5b731; --amber-ink:#1b1400; --on-navy:#ffffff; --on-navy-muted:#c4d3ec;
+  --edu:#2a7de1; --med:#17a2b8; --trd:#e8862a; --ok:#1c7c4d;
+  --head:'Plus Jakarta Sans','Inter',system-ui,sans-serif; --body:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --shadow:0 6px 24px rgba(11,42,91,.10);
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0a1426; --surface:#101e38; --tint:#13264a; --tint2:#0e1c36; --ink:#e8eefb; --muted:#9db0d1; --line:#233a63;
+  --navy:#0b2a5b; --blue:#6aa6f0; --shadow:0 6px 24px rgba(0,0,0,.4); color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --bg:#0a1426; --surface:#101e38; --tint:#13264a; --tint2:#0e1c36; --ink:#e8eefb; --muted:#9db0d1; --line:#233a63;
+  --navy:#0b2a5b; --blue:#6aa6f0; --shadow:0 6px 24px rgba(0,0,0,.4); color-scheme:dark;}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.6;margin:0}
+h1,h2,h3,h4{font-family:var(--head);line-height:1.2;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+svg.i{width:1em;height:1em;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+
+/* header */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--surface)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--surface);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:20px;height:64px}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;font-family:var(--head);font-weight:800;font-size:18px;letter-spacing:.01em;color:var(--navy)}
+:root[data-theme="dark"] .logo{color:#fff}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .logo{color:#fff}}
+.logo svg{width:40px;height:34px}
+nav{display:flex;gap:2px;margin-left:auto;align-items:center}
+.logo{white-space:nowrap}
+nav>a,.dd>button{font:600 12px var(--body);color:var(--ink);text-decoration:none;background:none;border:0;padding:22px 6px;cursor:pointer;display:flex;gap:4px;align-items:center;position:relative;white-space:nowrap}
+nav>a.btn{padding:10px 14px;color:#fff;font-size:12px}
+nav>a.on::after,.dd>button.on::after{content:"";position:absolute;left:10px;right:10px;bottom:12px;height:2px;background:var(--blue)}
+nav>a:hover,.dd>button:hover{color:var(--blue)}
+.dd{position:relative}
+.menu{display:none;position:absolute;top:100%;left:0;min-width:210px;background:var(--surface);border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow);padding:6px;z-index:5}
+.dd:hover .menu,.dd.open .menu{display:block}
+.menu a{display:block;padding:9px 12px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:500}
+.menu a:hover{background:var(--tint)}
+.btn{display:inline-flex;align-items:center;gap:8px;font:700 13px var(--body);padding:11px 18px;border-radius:6px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;white-space:nowrap}
+.btn.navy{background:var(--navy);color:#fff}
+.btn.navy:hover{background:var(--navy2)}
+.btn.amber{background:var(--amber);color:var(--amber-ink)}
+.btn.amber:hover{filter:brightness(1.07)}
+.btn.ghost{border-color:rgba(255,255,255,.7);color:#fff;background:transparent}
+.btn.ghost:hover{background:rgba(255,255,255,.12)}
+.btn.line{border-color:#fff;color:#fff;background:transparent}
+.burger{display:none;margin-left:auto;background:none;border:1px solid var(--line);border-radius:6px;width:42px;height:38px;color:var(--ink);cursor:pointer;font-size:20px}
+.theme{background:none;border:1px solid var(--line);border-radius:6px;width:36px;height:36px;color:var(--ink);cursor:pointer;display:grid;place-items:center;font-size:16px}
+@media (max-width:1230px){
+  .burger{display:block}
+  nav{display:none;position:absolute;top:64px;left:0;right:0;background:var(--surface);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:8px max(16px,env(safe-area-inset-left,0px)) 16px;max-height:calc(100vh - 80px);overflow:auto}
+  nav.show{display:flex}
+  nav>a,.dd>button{padding:12px 4px;width:100%}
+  nav>a.on::after,.dd>button.on::after{display:none}
+  .menu{display:block;position:static;border:0;box-shadow:none;padding:0 0 0 14px}
+  .theme{align-self:flex-start;margin-top:8px}
+}
+
+/* hero */
+.hero{background:linear-gradient(100deg,#0a2655 0%,#0d3270 55%,#1a4f9a 100%);color:var(--on-navy);position:relative;overflow:hidden}
+.hero .scene{position:absolute;right:0;top:0;bottom:0;width:62%;opacity:1}
+.hero .scene svg{width:100%;height:100%;display:block}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0a2655 0%,rgba(10,38,85,.92) 36%,rgba(10,38,85,0) 68%)}
+.hero .in{position:relative;z-index:2;padding-block:56px 0}
+.eyebrow{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600;color:var(--on-navy-muted)}
+.eyebrow::before{content:"";width:32px;height:3px;background:var(--amber)}
+.hero h1{font-size:clamp(34px,5vw,56px);font-weight:800;margin:20px 0 16px;max-width:560px;color:#fff}
+.hero p.lead{max-width:470px;font-size:17px;color:#e3ecfa}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin:28px 0 56px}
+.strip{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.18);margin-top:0}
+.strip a{display:flex;gap:12px;align-items:center;padding:20px 14px;text-decoration:none;font-size:13px;font-weight:600;line-height:1.3;color:#fff;border-right:1px solid rgba(255,255,255,.18)}
+.strip a:last-child{border-right:0}
+.strip a:hover{background:rgba(255,255,255,.08)}
+.strip svg{font-size:30px}
+.pagehero{background:linear-gradient(100deg,#0a2655,#0f3a80);color:#fff;position:relative;overflow:hidden}
+.pagehero .scene{position:absolute;right:0;top:0;bottom:0;width:55%}
+.pagehero .scene svg{width:100%;height:100%;display:block}
+.pagehero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0a2655 0%,rgba(10,38,85,.9) 38%,rgba(10,38,85,.1) 80%)}
+.pagehero .in{position:relative;z-index:2;padding-block:34px 56px}
+.crumbs{font-size:12px;color:var(--on-navy-muted);display:flex;gap:8px;margin-bottom:34px}
+.crumbs a{text-decoration:none}.crumbs a:hover{color:#fff}
+.pagehero h1{font-size:clamp(30px,4.4vw,46px);font-weight:800;color:#fff}
+.pagehero p{font-size:18px;margin-top:12px;max-width:460px;color:#e3ecfa}
+
+/* sections */
+section.s{padding-block:48px}
+section.tint{background:var(--tint2)}
+.h2{display:flex;align-items:center;gap:12px;font-size:22px;font-weight:700;margin-bottom:6px;color:var(--ink)}
+.h2::before{content:"";width:26px;height:3px;background:var(--amber);flex:none}
+.sub{color:var(--muted);margin:0 0 22px 38px}
+.sub.flat{margin-left:0}
+.about{display:grid;grid-template-columns:1fr 1fr auto;gap:36px;align-items:center}
+.about .pic{border-radius:6px 28px 6px 6px;overflow:hidden;aspect-ratio:16/10;background:var(--tint)}
+.about .pic svg{width:100%;height:100%;display:block}
+.about h2{font-size:clamp(24px,3vw,32px);font-weight:800;margin:10px 0 12px;color:var(--navy)}
+:root[data-theme="dark"] .about h2{color:#fff}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .about h2{color:#fff}}
+.about p{color:var(--muted);margin-bottom:18px}
+.stats{border-left:1px solid var(--line);padding-left:30px;display:grid;gap:18px}
+.stat{display:flex;gap:14px;align-items:center}
+.stat svg{font-size:28px;color:var(--blue)}
+.stat b{display:block;font-family:var(--head);font-size:16px}
+.stat span{font-size:12.5px;color:var(--muted)}
+@media (max-width:980px){.about{grid-template-columns:1fr}.stats{border-left:0;padding-left:0;grid-template-columns:repeat(2,1fr)}}
+
+.caps{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:10px}
+.cap{background:var(--tint);border:1px solid var(--line);border-radius:8px;padding:16px 8px;text-align:center;font-size:13px;font-weight:600;display:flex;flex-direction:column;align-items:center;gap:10px;line-height:1.3;transition:.15s}
+.cap:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.cap svg{font-size:32px;color:var(--navy)}
+:root[data-theme="dark"] .cap svg{color:var(--blue)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .cap svg{color:var(--blue)}}
+
+.catbar{display:flex;gap:20px;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;margin-bottom:6px}
+.search{display:flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--surface);width:min(100%,330px)}
+.search input{flex:1;min-width:0;border:0;padding:11px 14px;font:14px var(--body);background:transparent;color:var(--ink)}
+.search input:focus{outline:none}
+.search:focus-within{outline:3px solid var(--amber)}
+.search button{border:0;background:var(--tint);color:var(--navy);width:46px;cursor:pointer;font-size:18px;display:grid;place-items:center}
+:root[data-theme="dark"] .search button{color:var(--ink)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .search button{color:var(--ink)}}
+.divs{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.div{display:flex;gap:16px;background:var(--tint);border-radius:8px;border-left:5px solid var(--c);overflow:hidden;text-decoration:none;align-items:stretch}
+.div .ph{width:42%;min-height:128px;position:relative;background:linear-gradient(135deg,var(--c),#0b2a5b);display:grid;place-items:center;color:#fff;font-size:54px;flex:none}
+.div .ph svg{opacity:.92}
+.div .tx{padding:16px 14px 16px 0;display:flex;flex-direction:column;gap:4px;justify-content:center}
+.div h3{font-size:19px;font-weight:800;color:var(--ink)}
+.div .tx span{font-size:13.5px;font-weight:600;color:var(--ink)}
+.div .tx em{font-style:normal;font-size:12px;color:var(--blue);text-decoration:underline;margin-top:8px}
+
+.inds{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.ind{position:relative;height:116px;border-radius:6px;overflow:hidden;display:flex;align-items:flex-end;padding:12px 14px;text-decoration:none;color:#fff;font:700 16px/1.2 var(--head);background:var(--g)}
+.ind .ico{position:absolute;right:16px;top:12px;font-size:40px;opacity:.28}
+.ind::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,20,50,.72),rgba(6,20,50,0) 70%)}
+.ind span{position:relative}
+.ind .go{position:absolute;right:12px;bottom:12px;width:26px;height:26px;border-radius:50%;background:#fff;color:var(--navy);display:grid;place-items:center;font-size:14px}
+
+.steps{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;position:relative;counter-reset:st}
+.steps::before{content:"";position:absolute;left:8%;right:8%;top:14px;border-top:2px dotted var(--line)}
+.step{text-align:center;position:relative;font-size:13px;font-weight:500;padding:0 4px}
+.step i{font-style:normal;display:grid;place-items:center;width:28px;height:28px;margin:0 auto 10px;border-radius:50%;background:var(--navy);color:#fff;font:700 11px var(--body);position:relative;z-index:1;border:3px solid var(--bg)}
+.step b{display:block;font-size:13px}
+.step small{display:block;color:var(--muted);font-size:12px;margin-top:4px;line-height:1.4}
+@media (max-width:860px){.steps{grid-template-columns:1fr 1fr}.steps::before{display:none}}
+@media (max-width:420px){.steps{grid-template-columns:1fr}}
+
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:860px){.duo{grid-template-columns:1fr}}
+.logi{display:flex;gap:20px;align-items:center;justify-content:space-between;padding:16px 8px}
+.logi h2{font-size:26px;font-weight:800;color:var(--navy)}
+:root[data-theme="dark"] .logi h2{color:#fff}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .logi h2{color:#fff}}
+.logi h4{font-size:15px;margin:6px 0 10px}
+.logi p{color:var(--muted);font-size:13.5px;margin-bottom:16px;max-width:300px}
+.logi svg.map{width:190px;flex:none}
+.rfq{border-radius:8px;padding:30px;color:#fff;background:linear-gradient(110deg,#0b2a5b 40%,#1d5fb4);position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:center;min-height:210px}
+.rfq h2{font-size:26px;font-weight:800;color:#fff}
+.rfq p{margin:8px 0 18px;color:#e3ecfa;max-width:360px}
+.rfq .tower{position:absolute;right:-10px;bottom:0;width:48%;opacity:.35}
+.rfq>*:not(.tower){position:relative}
+
+/* about */
+.who{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:center}
+.who .pic{border-radius:8px;overflow:hidden;aspect-ratio:16/10}
+.who .pic svg{width:100%;height:100%;display:block}
+.who p{color:var(--muted);margin-bottom:12px}
+@media (max-width:860px){.who{grid-template-columns:1fr}}
+.grid{display:grid;gap:12px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.tile{background:var(--tint);border:1px solid var(--line);border-radius:8px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.tile svg{font-size:30px;color:var(--blue)}
+.tile h4{font-size:15px;font-weight:700}
+.tile p{font-size:13px;color:var(--muted)}
+.tile.row{flex-direction:row;gap:14px;align-items:flex-start}
+.mv{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:760px){.mv{grid-template-columns:1fr}}
+.mvc{border-radius:8px;padding:28px;color:#fff;background:linear-gradient(100deg,#0b2a5b,#1d5fb4)}
+.mvc.alt{background:linear-gradient(100deg,#123a7a,#0b2a5b)}
+.mvc h3{font-size:22px;color:#fff;display:flex;gap:10px;align-items:center;margin-bottom:8px}
+.mvc p{color:#e3ecfa}
+.reach{display:flex;gap:26px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.reach svg.map{width:170px}
+
+/* products */
+.tabs{display:flex;gap:10px;flex-wrap:wrap}
+.tab{border:1px solid var(--line);background:var(--tint);color:var(--ink);padding:8px 18px;border-radius:6px;font:700 13px var(--body);cursor:pointer}
+.tab.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.dcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-bottom:34px}
+.dcard{border:1px solid var(--line);background:var(--tint);border-radius:8px;padding:20px;text-align:center;cursor:pointer;font:inherit;color:var(--ink)}
+.dcard.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.dcard svg{font-size:34px}
+.dcard h4{font-size:20px;margin:6px 0 2px}
+.dcard small{display:block;font-size:12.5px}
+.dcard u{font-size:12.5px;font-weight:600;display:block;margin-top:8px}
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-top:18px}
+.cat{border:1px solid var(--line);background:var(--surface);border-radius:8px;overflow:hidden;cursor:pointer;text-align:left;padding:0;font:inherit;color:var(--ink);display:flex;flex-direction:column;transition:.15s}
+.cat:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.cat .ph{height:96px;display:grid;place-items:center;color:#fff;font-size:42px;background:linear-gradient(135deg,var(--c),#0b2a5b);position:relative}
+.cat .ph code{position:absolute;left:8px;top:8px;font:600 10.5px ui-monospace,Menlo,monospace;background:rgba(0,0,0,.35);padding:2px 6px;border-radius:3px}
+.cat .t{padding:12px;font-size:13.5px;font-weight:600;display:flex;justify-content:space-between;gap:8px;align-items:center;flex:1;line-height:1.3}
+.cat .t svg{color:var(--blue);font-size:16px;flex:none}
+.empty{padding:30px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:8px;grid-column:1/-1}
+.banner{margin-top:36px;border-radius:8px;padding:26px 30px;color:#fff;background:linear-gradient(100deg,#0b2a5b,#1d5fb4);display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap}
+.banner h3{font-size:22px;color:#fff}.banner p{color:#e3ecfa;margin-top:4px}
+.modal{position:fixed;inset:0;background:rgba(5,14,34,.6);z-index:100;display:grid;place-items:center;padding:16px}
+.modal .box{background:var(--surface);max-width:560px;width:100%;border-radius:10px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.4);max-height:90vh;overflow-y:auto}
+.modal .top{padding:22px;color:#fff;background:linear-gradient(135deg,var(--c),#0b2a5b);display:flex;gap:16px;align-items:center}
+.modal .top svg{font-size:44px}
+.modal .top code{font:600 12px ui-monospace,Menlo,monospace;opacity:.9}
+.modal .top h3{color:#fff;font-size:20px}
+.modal .bd{padding:22px;display:grid;gap:14px}
+.modal .acts{display:flex;gap:10px;flex-wrap:wrap}
+.modal .btn.line2{border-color:var(--line);color:var(--ink);background:none}
+
+/* tables */
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:13.5px}
+th{background:var(--navy);color:#fff;text-align:left;padding:11px 14px;font-size:12.5px}
+td{padding:12px 14px;border-top:1px solid var(--line);vertical-align:top}
+tr:nth-child(even) td{background:var(--tint2)}
+td:first-child{font-weight:600}
+code.c{font:600 12px ui-monospace,Menlo,monospace;color:var(--blue)}
+.chan{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.chan .tile h4{display:flex;gap:10px;align-items:center}
+.chan .tile h4 svg{font-size:22px}
+.chan .tile small{font-size:12px;color:var(--blue);font-weight:600}
+.exp{display:grid;grid-template-columns:1fr 1.1fr;gap:34px;align-items:center}
+.exp .pic{border-radius:8px;overflow:hidden;aspect-ratio:16/10}.exp .pic svg{width:100%;height:100%;display:block}
+.exp p{color:var(--muted);margin:8px 0 16px}
+@media (max-width:860px){.exp{grid-template-columns:1fr}}
+.bench{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.bench .tile b{font-family:var(--head);font-size:15px}
+
+/* contact */
+.cgrid{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:start}
+@media (max-width:900px){.cgrid{grid-template-columns:1fr}}
+form.f{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:24px;display:grid;gap:14px;box-shadow:var(--shadow)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:560px){.row2{grid-template-columns:1fr}}
+label{font-size:12.5px;font-weight:600;display:grid;gap:5px}
+input,select,textarea{font:14px var(--body);padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);width:100%;min-width:0}
+input[aria-invalid="true"],select[aria-invalid="true"],textarea[aria-invalid="true"]{border-color:#d33}
+.err{color:#d33;font-size:12px;font-weight:500}
+.addrow{display:grid;grid-template-columns:1fr 90px auto;gap:8px;align-items:end}
+@media (max-width:560px){.addrow{grid-template-columns:1fr 80px}.addrow .btn{grid-column:1/-1;justify-content:center}}
+.info{display:grid;gap:12px}
+.ic{display:flex;gap:14px;align-items:flex-start;background:var(--tint);border-radius:8px;padding:16px;border:1px solid var(--line)}
+.ic svg{font-size:22px;color:var(--blue);margin-top:2px}
+.ic b{display:block;font-size:13px}
+.ic span{font-size:14px;overflow-wrap:anywhere}
+.ok{background:var(--tint);border:1px solid var(--ok);border-radius:10px;padding:22px;display:grid;gap:12px}
+.ok h3{color:var(--ok);display:flex;gap:8px;align-items:center}
+.ok pre{white-space:pre-wrap;font:12.5px/1.5 ui-monospace,Menlo,monospace;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:12px;margin:0;overflow-wrap:anywhere}
+ol.guide{margin:0;padding-left:20px;color:var(--muted);display:grid;gap:8px}
+ol.guide b{color:var(--ink)}
+
+/* footer */
+footer{background:var(--navy);color:#fff;margin-top:0}
+.fg{display:grid;grid-template-columns:1.3fr repeat(4,1fr);gap:0;padding-block:34px}
+.fg>div{padding:0 20px;border-left:1px solid rgba(255,255,255,.18)}
+.fg>div:first-child{border-left:0;padding-left:0}
+footer h5{font:700 13px var(--body);margin:0 0 12px;color:#fff}
+footer a{display:block;text-decoration:none;font-size:12.5px;color:var(--on-navy-muted);padding:3px 0}
+footer a:hover{color:#fff}
+footer .logo{color:#fff}
+footer p{font-size:13px;color:var(--on-navy-muted);margin-top:10px;max-width:230px}
+.fc{display:flex;gap:8px;font-size:12.5px;color:var(--on-navy-muted);margin-bottom:8px;overflow-wrap:anywhere}
+.fc svg{color:var(--amber);font-size:15px;margin-top:3px}
+.fb{border-top:1px solid rgba(255,255,255,.18);padding-block:16px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--on-navy-muted)}
+@media (max-width:960px){.fg{grid-template-columns:1fr 1fr;gap:26px 0}.fg>div:nth-child(odd){border-left:0;padding-left:0}.fg>div:first-child{grid-column:1/-1}}
+@media (max-width:520px){.fg{grid-template-columns:1fr}.fg>div{border-left:0;padding:0}.strip{grid-template-columns:1fr 1fr}.strip a:nth-child(2){border-right:0}.strip a{border-bottom:1px solid rgba(255,255,255,.18)}.hero .scene{width:100%;opacity:.5}.logi{flex-direction:column;align-items:flex-start}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* ---- photo + motion layer ---- */
+.scene img,.pic img,.ph img,.ind img,.div .ph img,.tower img{width:100%;height:100%;object-fit:cover;display:block}
+.hero .scene img{animation:kb 22s ease-in-out infinite alternate;transform-origin:70% 50%}
+.pagehero .scene img{animation:kb 22s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.09)}}
+.hero .scene{width:60%}
+.hero::after{background:linear-gradient(90deg,#0a2655 0%,#0a2655 38%,rgba(10,38,85,.75) 52%,rgba(10,38,85,0) 76%)}
+.pagehero::after{background:linear-gradient(90deg,#0a2655 0%,#0a2655 30%,rgba(10,38,85,.78) 48%,rgba(10,38,85,0) 78%)}
+.pagehero .scene{width:62%}
+.hero .eyebrow,.hero h1,.hero p.lead,.hero .cta,.strip,.pagehero .crumbs,.pagehero h1,.pagehero p{animation:up .8s cubic-bezier(.2,.7,.2,1) both}
+.hero h1,.pagehero h1{animation-delay:.12s}.hero p.lead,.pagehero p{animation-delay:.24s}.hero .cta{animation-delay:.36s}.strip{animation-delay:.5s}
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+#app{animation:pagein .45s ease both}
+@keyframes pagein{from{opacity:0}to{opacity:1}}
+.hero h1{font-size:clamp(32px,4.4vw,50px);line-height:1.12;letter-spacing:-.01em}
+.strip{background:linear-gradient(0deg,rgba(7,28,66,.55),rgba(7,28,66,0));backdrop-filter:blur(1px)}
+.about .pic{position:relative;overflow:visible;background:none;aspect-ratio:auto;height:230px}
+.about .pic::before{content:"";position:absolute;right:-18px;top:0;bottom:0;width:60px;background:var(--navy2);clip-path:polygon(60% 0,100% 0,40% 100%,0 100%);z-index:0}
+.about .pic img{position:relative;z-index:1;clip-path:polygon(0 0,100% 0,90% 100%,0 100%);border-radius:4px 0 0 4px;height:100%}
+.who .pic,.exp .pic{box-shadow:var(--shadow)}
+.div{align-items:center;padding:10px 10px 10px 0;background:var(--tint);transition:transform .25s,box-shadow .25s}
+.div:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.div .ph{width:38%;min-height:0;height:104px;margin-left:10px;border-radius:4px;overflow:hidden;background:none}
+.div .ph img{transition:transform .6s}
+.div:hover .ph img{transform:scale(1.1)}
+.div .tx{padding:0 4px}
+.ind{height:118px;background:#0b2a5b}
+.ind img{position:absolute;inset:0;transition:transform .7s}
+.ind:hover img{transform:scale(1.1)}
+.ind::before{z-index:1;background:linear-gradient(0deg,rgba(6,20,50,.85),rgba(6,20,50,.05) 75%)}
+.ind span{position:relative;z-index:2}
+.ind .go{z-index:2;transition:transform .25s}
+.ind:hover .go{transform:translateX(4px)}
+.cat .ph{height:104px;background:#eef3fa;overflow:hidden}
+.cat .ph img{transition:transform .6s}
+.cat:hover .ph img{transform:scale(1.1)}
+.cat .ph code{background:rgba(11,42,91,.75);z-index:2}
+.cat .t svg{transition:transform .25s}
+.cat:hover .t svg{transform:translateX(4px)}
+.modal .top{background:var(--navy);padding:0;display:block;position:relative}
+.modal .top .mph{width:100%;height:180px;object-fit:cover;display:block}
+.modal .top>div{position:absolute;left:0;right:0;bottom:0;padding:44px 22px 16px;background:linear-gradient(0deg,rgba(6,20,50,.9),rgba(6,20,50,0))}
+.modal .box{animation:pop .3s cubic-bezier(.2,.8,.2,1) both}
+.modal{animation:pagein .2s both}
+@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.97)}to{opacity:1;transform:none}}
+.mvc{background:linear-gradient(90deg,rgba(11,42,91,.97) 38%,rgba(11,42,91,.55)),var(--bgimg) center/cover;min-height:170px;position:relative;overflow:hidden}
+.mvc.alt{background:linear-gradient(90deg,rgba(11,42,91,.97) 40%,rgba(11,42,91,.45)),var(--bgimg) center/cover}
+.mvc p{max-width:380px}
+.rfq .tower{width:52%;opacity:1;right:0;top:0;bottom:0;position:absolute;-webkit-mask-image:linear-gradient(90deg,transparent,#000 55%);mask-image:linear-gradient(90deg,transparent,#000 55%)}
+.rfq::after{content:none}
+.btn svg{transition:transform .25s}.btn:hover svg{transform:translateX(5px)}
+.btn{transition:background .2s,filter .2s,transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.2)}
+.cap,.tile,.stat{transition:transform .25s,box-shadow .25s}
+.tile:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.cap svg{transition:transform .3s}.cap:hover svg{transform:scale(1.15) rotate(-4deg)}
+.step i{transition:transform .25s,background .25s}.step:hover i{transform:scale(1.2);background:var(--blue)}
+.steps::before{border-top-style:dashed}
+nav>a.on::after,.dd>button.on::after{animation:grow .4s ease both;transform-origin:left}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+header{transition:box-shadow .25s}header.sc{box-shadow:0 4px 20px rgba(11,42,91,.14)}
+.logo svg{transition:transform .4s}.logo:hover svg{transform:rotate(-8deg) scale(1.08)}
+.menu{animation:pagein .18s both}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media (max-width:980px){.about .pic{height:210px}}
+@media (max-width:520px){.hero::after{background:linear-gradient(90deg,rgba(10,38,85,.92),rgba(10,38,85,.6))}.hero .scene{width:100%}.pagehero .scene{width:100%;opacity:.55}}
+
+/* ---- motion v2: page transitions, scroll reveals, interaction feedback ---- */
+:root{--ease:cubic-bezier(.22,1,.36,1)}
+
+/* page-to-page transition (fade out, swap, rise in) */
+#app{animation:none;will-change:opacity,transform}
+#app.entering{animation:pageenter .48s var(--ease) both}
+#app.leaving{opacity:0;transform:translateY(-6px);transition:opacity .18s var(--ease),transform .18s var(--ease);pointer-events:none}
+@keyframes pageenter{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+/* header: scroll progress bar + sliding nav underline */
+header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;background:linear-gradient(90deg,var(--amber),var(--blue));transform:scaleX(var(--p,0));transform-origin:left;pointer-events:none;transition:transform .08s linear}
+nav>a:not(.btn)::after,.dd>button::after{content:"";position:absolute;left:10px;right:10px;bottom:12px;height:2px;background:var(--blue);transform:scaleX(0);transform-origin:left;transition:transform .28s var(--ease)}
+nav>a:not(.btn):hover::after,.dd>button:hover::after,.dd:hover>button::after,.dd:focus-within>button::after,nav>a.on::after,.dd>button.on::after{transform:scaleX(1)}
+
+/* dropdown: fade + slide instead of popping in */
+.dd>button span{display:inline-block;transition:transform .25s var(--ease)}
+.dd:hover>button span,.dd:focus-within>button span{transform:rotate(180deg)}
+.menu{display:block;visibility:hidden;opacity:0;transform:translateY(-6px);pointer-events:none;animation:none;transition:opacity .2s var(--ease),transform .24s var(--ease),visibility 0s .24s}
+.dd:hover .menu,.dd.open .menu,.dd:focus-within .menu{visibility:visible;opacity:1;transform:none;pointer-events:auto;transition-delay:0s}
+.menu a{transition:background .15s,color .15s,padding .22s var(--ease)}
+.menu a:hover{padding-left:16px;color:var(--blue)}
+
+/* mobile menu: slide down, items cascade in */
+@media (max-width:1230px){
+  nav>a:not(.btn)::after,.dd>button::after{display:none}
+  nav{display:flex;visibility:hidden;opacity:0;transform:translateY(-10px);pointer-events:none;transition:opacity .25s var(--ease),transform .3s var(--ease),visibility 0s .3s}
+  nav.show{visibility:visible;opacity:1;transform:none;pointer-events:auto;transition-delay:0s}
+  .menu,.dd:hover .menu,.dd.open .menu,.dd:focus-within .menu{visibility:inherit;opacity:1;transform:none;pointer-events:inherit;transition:none}
+  nav.show>*{animation:navitem .36s var(--ease) backwards}
+  nav.show>*:nth-child(1){animation-delay:.02s}nav.show>*:nth-child(2){animation-delay:.05s}nav.show>*:nth-child(3){animation-delay:.08s}
+  nav.show>*:nth-child(4){animation-delay:.11s}nav.show>*:nth-child(5){animation-delay:.14s}nav.show>*:nth-child(6){animation-delay:.17s}
+  nav.show>*:nth-child(7){animation-delay:.20s}nav.show>*:nth-child(8){animation-delay:.23s}nav.show>*:nth-child(9){animation-delay:.26s}
+}
+@keyframes navitem{from{opacity:0;transform:translateY(-8px)}}
+.burger{transition:background .2s,transform .32s var(--ease)}
+.burger[aria-expanded="true"]{background:var(--tint);transform:rotate(90deg)}
+.theme{transition:background .2s,border-color .2s,transform .2s var(--ease)}
+.theme:hover{background:var(--tint);border-color:var(--blue)}
+.theme:active{transform:scale(.92)}
+.theme svg{transition:transform .5s var(--ease)}
+
+/* buttons: shine sweep on hover, press-in on click, one gentle attention ring on the hero CTA */
+.btn{position:relative;overflow:hidden;isolation:isolate;transition:background .22s var(--ease),filter .22s var(--ease),transform .24s var(--ease),box-shadow .24s var(--ease)}
+.btn::before{content:"";position:absolute;top:0;bottom:0;left:0;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.38),transparent);transform:translateX(-170%) skewX(-20deg);pointer-events:none;z-index:-1}
+.btn:hover::before{transform:translateX(330%) skewX(-20deg);transition:transform .75s var(--ease)}
+.btn:active{transform:translateY(0) scale(.97);box-shadow:none}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(245,183,49,.6)}75%,100%{box-shadow:0 0 0 16px rgba(245,183,49,0)}}
+.hero .cta .btn.amber{animation:ring 1.9s ease-out 1.5s 3}
+.hero .eyebrow::before{transform-origin:left;animation:grow .8s .45s var(--ease) backwards}
+
+/* hero strip, cards, tabs */
+.strip a{transition:background .25s var(--ease)}
+.strip svg{transition:transform .32s var(--ease)}
+.strip a:hover svg{transform:translateY(-3px) scale(1.12)}
+.ind{transition:transform .32s var(--ease),box-shadow .32s var(--ease)}
+.ind:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.ic{transition:transform .28s var(--ease),box-shadow .28s var(--ease),border-color .25s}
+.ic:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--blue)}
+.cap{transition:transform .28s var(--ease),box-shadow .28s var(--ease),border-color .25s}
+.cap:hover{border-color:var(--blue)}
+.tile{transition:transform .28s var(--ease),box-shadow .28s var(--ease),border-color .25s}
+.tile:hover{border-color:var(--blue)}
+.ic svg,.tile svg,.stat svg{transition:transform .32s var(--ease)}
+.ic:hover svg,.tile:hover svg,.stat:hover svg{transform:scale(1.14) rotate(-5deg)}
+.cat{transition:transform .3s var(--ease),box-shadow .3s var(--ease),border-color .22s}
+.cat:hover{border-color:var(--blue)}
+.cat:active,.tab:active,.dcard:active{transform:scale(.97)}
+.tab,.dcard{transition:background .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease),transform .25s var(--ease),box-shadow .25s var(--ease)}
+.tab:hover:not(.on){border-color:var(--blue)}
+.dcard:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.dcard svg{transition:transform .32s var(--ease)}
+.dcard:hover svg{transform:scale(1.14) rotate(-4deg)}
+.search{transition:border-color .2s}
+.search:focus-within{border-color:var(--blue)}
+.search button{transition:background .2s,transform .15s}
+.search button:hover{background:var(--line)}
+.search button:active{transform:scale(.92)}
+.rfq .tower img{transition:transform 1.1s var(--ease)}
+.rfq:hover .tower img{transform:scale(1.06)}
+
+/* filtered product cards: only newly shown ones animate in */
+@keyframes cardin{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+.cat.new{animation:cardin .38s var(--ease) both;animation-delay:var(--d,0ms)}
+.empty.pop{animation:cardin .32s var(--ease) both}
+
+/* tables, forms, footer */
+td{transition:background .2s}
+tbody tr:hover td{background:var(--tint)}
+input,select,textarea{transition:border-color .2s,box-shadow .2s,background .2s}
+input:hover,select:hover,textarea:hover{border-color:var(--blue)}
+label{transition:color .2s}
+label:focus-within{color:var(--blue)}
+@keyframes shake{10%,90%{transform:translateX(-2px)}20%,80%{transform:translateX(4px)}30%,50%,70%{transform:translateX(-6px)}40%,60%{transform:translateX(6px)}}
+.shake{animation:shake .42s var(--ease)}
+@keyframes flash{from{box-shadow:0 0 0 4px rgba(245,183,49,.85);background:var(--tint)}to{box-shadow:0 0 0 0 rgba(245,183,49,0)}}
+.flash{animation:flash .9s ease-out}
+@keyframes errin{from{opacity:0;transform:translateY(-6px)}}
+.err:not(:empty){animation:errin .3s var(--ease)}
+.ok{animation:pop .45s var(--ease) both}
+@keyframes draw{to{stroke-dashoffset:0}}
+footer a{transition:color .2s,transform .25s var(--ease)}
+footer a:hover{transform:translateX(4px)}
+
+/* modal: blurred backdrop, image settles, content cascades, animated close */
+.modal{backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+.modal .top{overflow:hidden}
+.modal .mph{animation:settle 1s var(--ease) both}
+@keyframes settle{from{transform:scale(1.12)}to{transform:scale(1)}}
+@keyframes up2{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.modal .bd>*{animation:up2 .45s var(--ease) both}
+.modal .bd>*:nth-child(2){animation-delay:.1s}
+.modal.closing{animation:fadeout .2s ease both;pointer-events:none}
+.modal.closing .box{animation:popout .2s ease both}
+@keyframes fadeout{to{opacity:0}}
+@keyframes popout{to{opacity:0;transform:translateY(10px) scale(.97)}}
+
+/* back-to-top */
+#totop{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:50%;border:0;background:var(--amber);color:var(--amber-ink);display:grid;place-items:center;font-size:20px;cursor:pointer;box-shadow:0 8px 20px rgba(11,42,91,.35);z-index:40;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(16px) scale(.8);transition:opacity .25s var(--ease),transform .3s var(--ease),visibility 0s .3s}
+#totop.show{opacity:1;visibility:visible;pointer-events:auto;transform:none;transition-delay:0s}
+#totop.show:hover{transform:translateY(-3px)}
+#totop.show:active{transform:scale(.92)}
+#totop svg{transform:rotate(-90deg)}
+
+/* states that hide content or need motion to look right: only when motion is allowed */
+@media (prefers-reduced-motion:no-preference){
+  .rv{opacity:0;transform:translateY(22px);transition:opacity .65s var(--ease) var(--d,0ms),transform .65s var(--ease) var(--d,0ms)}
+  .rv.in{opacity:1;transform:none}
+  .hl::before{transform:scaleX(0);transform-origin:left;transition:transform .65s var(--ease) .12s}
+  .hl.in::before{transform:scaleX(1)}
+  .steps::before{transform:scaleX(0);transform-origin:left;transition:transform 1.1s var(--ease) .15s}
+  .steps.in::before{transform:scaleX(1)}
+  img.fd{opacity:0;transition:opacity .6s ease}
+  img.fd.ld{opacity:1}
+  .div .ph img.fd,.cat .ph img.fd{transition:opacity .6s ease,transform .55s var(--ease)}
+  .ind img.fd{transition:opacity .6s ease,transform .65s var(--ease)}
+  .hero .scene,.pagehero .scene{top:-50px;bottom:-50px;will-change:transform}
+  .ok h3 svg path{stroke-dasharray:24;stroke-dashoffset:24;animation:draw .55s .25s ease-out forwards}
+  html.theming *,html.theming *::before,html.theming *::after{transition:background-color .35s ease,color .35s ease,border-color .35s ease,box-shadow .35s ease,fill .35s ease,stroke .35s ease!important}
+}
+</style>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#home" aria-label="V Raxxo India home"><span id="logoMark"></span>V RAXXO INDIA</a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav id="nav" aria-label="Main"></nav>
+  </div>
+</header>
+<main id="app"></main>
+<footer id="foot"></footer>
+<div id="modalRoot"></div>
+<button id="totop" aria-label="Back to top"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+
+<script>
+(function(){
+/* ---------- data ---------- */
+var CO={name:'V Raxxo India',addr:'Shop No 791, Baba Faridhpuri, West Patel Nagar, Patel Nagar, New Delhi, Delhi – 110008, India',short:'West Patel Nagar, New Delhi – 110008',ph1:'+91 84471 68835',ph2:'084471 68835',mail:'vraxxo1india@gmail.com',hours:'Monday – Saturday: 10:30 AM – 6:30 PM IST | Sunday: Closed'};
+var P={
+arrow:'M5 12h14M13 6l6 6-6 6',search:'M11 4a7 7 0 100 14 7 7 0 000-14zM21 21l-5-5',
+phone:'M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z',
+mail:'M3 6h18v12H3zM3 7l9 7 9-7',pin:'M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11zM12 12a2.5 2.5 0 100-5 2.5 2.5 0 000 5z',
+clock:'M12 3a9 9 0 100 18 9 9 0 000-18zM12 7v5l3 2',shield:'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM8.5 12l2.5 2.5 4.5-5',
+truck:'M2 6h12v10H2zM14 9h4l3 3v4h-7zM6 19a2 2 0 100-4 2 2 0 000 4zM17 19a2 2 0 100-4 2 2 0 000 4z',
+boxes:'M12 3l4 2v4l-4 2-4-2V5zM6 12l4 2v4l-4 2-4-2v-4zM18 12l4 2v4l-4 2-4-2v-4z',
+doc:'M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6',cart:'M3 4h3l2 11h10l2-8H7M10 20a1 1 0 100-2 1 1 0 000 2zM17 20a1 1 0 100-2 1 1 0 000 2z',
+gavel:'M13 4l5 5-3 3-5-5zM9 8l-5 5 3 3 5-5zM12 13l8 8M3 21h8',star:'M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z',
+handshake:'M2 12l5-5 4 2 3-2 6 5-4 5-3-1-2 2-3-1-4 1zM8 14l3 3',building:'M4 21V5l8-2v18M12 9h8v12M7 8h2M7 12h2M7 16h2M15 13h2M15 17h2',
+cap:'M2 9l10-5 10 5-10 5zM6 11v5c3 2.5 9 2.5 12 0v-5',plus:'M12 3a9 9 0 100 18 9 9 0 000-18zM12 8v8M8 12h8',
+gear:'M12 8a4 4 0 100 8 4 4 0 000-8zM12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2',
+bed:'M3 18V7M3 14h18v4M21 14v-3a3 3 0 00-3-3h-8v6',flask:'M9 3h6M10 3v6l-5 9a2 2 0 002 3h10a2 2 0 002-3l-5-9V3M8 15h8',
+laptop:'M5 5h14v10H5zM2 19h20',helmet:'M4 16a8 8 0 0116 0zM3 16h18v2H3zM12 8v4',
+ball:'M12 3a9 9 0 100 18 9 9 0 000-18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18',drop:'M12 3s6 6.5 6 11a6 6 0 01-12 0c0-4.5 6-11 6-11z',
+tools:'M14 6a4 4 0 005 5l-9 9a2.1 2.1 0 01-3-3zM6 4l4 4',bolt:'M13 3L5 14h6l-1 7 8-11h-6z',chair:'M7 4h10v8H7zM5 12h14v3H5zM8 15v6M16 15v6',
+book:'M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2zM4 19V5',cam:'M3 8h13v9H3zM16 11l5-3v9l-5-3',bin:'M5 7h14M9 7V4h6v3M7 7l1 13h8l1-13',
+pen:'M4 20l1-4L16 5l3 3L8 19zM14 7l3 3',monitor:'M3 4h18v12H3zM8 20h8M12 16v4',swing:'M4 3h16M7 3l-2 15M17 3l2 15M9 18h6',
+more:'M5 12h.01M12 12h.01M19 12h.01',heart:'M12 20s-8-5-8-11a4.5 4.5 0 018-2.5A4.5 4.5 0 0120 9c0 6-8 11-8 11z',
+wheel:'M12 3a9 9 0 100 18 9 9 0 000-18zM12 9a3 3 0 100 6 3 3 0 000-6z',scope:'M9 3l4 8M7 5l4 8M5 21h12M11 17a4 4 0 004-4',
+fire:'M12 3c1 4 5 5 5 10a5 5 0 01-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-9z',spray:'M8 8h6v13H8zM9 8V5h4v3M14 6h3M14 4l3-1M14 8l3 1',
+sofa:'M4 11V8a2 2 0 012-2h12a2 2 0 012 2v3M3 11a2 2 0 014 0v2h10v-2a2 2 0 014 0v5H3zM5 16v3M19 16v3',net:'M12 4v6M5 20v-4h14v4M12 10v6M4 14h16',
+palette:'M12 3a9 9 0 100 18c1.5 0 2-1 1.5-2s0-2 1.5-2h2a3 3 0 003-3c0-6-4-11-8-11zM8 11h.01M12 8h.01M16 11h.01',
+check:'M5 12l4 4 10-10',sun:'M12 4v2M12 18v2M4 12h2M18 12h2M6 6l1.5 1.5M16.5 16.5L18 18M18 6l-1.5 1.5M7.5 16.5L6 18M12 8a4 4 0 100 8 4 4 0 000-8z',
+eye:'M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM12 9a3 3 0 100 6 3 3 0 000-6z',target:'M12 3a9 9 0 100 18 9 9 0 000-18zM12 8a4 4 0 100 8 4 4 0 000-8zM12 11a1 1 0 100 2 1 1 0 000-2z'};
+function ic(n,cls){return '<svg class="i '+(cls||'')+'" viewBox="0 0 24 24" aria-hidden="true"><path d="'+(P[n]||P.more)+'"/></svg>'}
+
+var DIV={
+ EDU:{code:'VRX-EDU',name:'School & Educational Institutions',short:'School & Educational Institutions',color:'#2a7de1',icon:'cap',n:8,scope:'Classroom & staff furniture, outdoor/indoor playground systems, books & stationery, science laboratories, smart classroom IT/AV, sports gear, hygiene & library assets.'},
+ MED:{code:'VRX-MED',name:'Hospital & Healthcare Institutions',short:'Hospital & Healthcare Institutions',color:'#17a2b8',icon:'plus',n:9,scope:'Hospital beds & ward furniture, patient monitors & clinical devices, diagnostic/pathology lab tools, surgical/OT gear, mobility aids, pharma & hospital linen.'},
+ TRD:{code:'VRX-TRD',name:'IT, Safety & General Commercial Trade',short:'IT, Safety & General Commercial Trade',color:'#e8862a',icon:'gear',n:9,scope:'Enterprise computers & office electronics, CCTV & networking, electrical switchgear/cables, workplace PPE/safety, bulk cleaning, waste segregation, housekeeping, office furniture & custom sourcing.'}};
+var CATS=[
+['EDU',1,'School & Institutional Furniture','chair','Single and dual student desks, classroom tables, ergonomic student chairs, heavy-duty classroom benches, teacher tables and chairs, faculty/staff room seating, administrative office desks, and campus storage cabinets.'],
+['EDU',2,'Playground Equipment','swing','Heavy-gauge outdoor swings, slides, merry-go-rounds, climbing frames, see-saws, multi-play activity stations, and safe indoor soft-play equipment for pre-primary and primary wings.'],
+['EDU',3,'Educational Supplies & Stationery','pen','Academic textbooks, reference books, ruled/unruled notebooks, registers, writing instruments, geometry and drawing kits, school bags, examination stationery, and classroom teaching accessories.'],
+['EDU',4,'Laboratory Equipment','flask','Complete Physics, Chemistry, Biology, and General Science laboratory apparatus, glassware, optical instruments, lab models, specimen kits, chemical storage, and practical workstation accessories.'],
+['EDU',5,'School IT & Smart Classroom Electronics','monitor','Desktop computers, laptops, multifunction printers, multimedia projectors, interactive smart boards, digital podiums, campus CCTV surveillance cameras, networking hardware, and AV cables/accessories.'],
+['EDU',6,'Sports & Athletic Equipment','ball','Team sports kits (cricket, football, basketball, volleyball, badminton), indoor games equipment (table tennis, chess, carrom), track-and-field athletics gear, mats, and physical education fitness equipment.'],
+['EDU',7,'Campus Cleaning & Hygiene Supplies','drop','Institutional floor cleaners, surface disinfectants, handwash and sanitization dispensers, color-coded dustbins, mops, brooms, and bulk washroom hygiene consumables.'],
+['EDU',8,'Art, Craft, Library & AV Requirements','palette','Fine art and craft materials, library book racks, reading tables, cataloguing accessories, audio-visual teaching aids, auditorium/classroom electrical items, and specialized institutional requisites.'],
+['MED',1,'Hospital & Ward Furniture','bed','Manual and motorized hospital beds, ICU/Fowler beds, examination tables, patient waiting chairs, revolving clinical stools, bedside lockers/cabinets, medicine/instrument trolleys, and general ward furniture.'],
+['MED',2,'Medical & Clinical Equipment','heart','Multi-parameter patient monitors, ECG machines, digital and aneroid BP apparatus, pulse oximeters, oxygen concentrators/cylinders and flowmeters, nebulizers, suction units, and bedside diagnostic devices.'],
+['MED',3,'Laboratory & Diagnostic Instruments','scope','Clinical and pathology laboratory equipment, binocular/trinocular microscopes, centrifuges, analyzers, diagnostic testing instruments, specimen handling tools, and laboratory accessories.'],
+['MED',4,'Surgical & OT Equipment','tools','Stainless-steel surgical instruments, operation theatre (OT) tables and lights, sterilization/autoclave accessories, surgical trays, and specialized procedural equipment.'],
+['MED',5,'Medical Consumables & Disposables','plus','Sterile disposable syringes, latex/nitrile examination and surgical gloves, 3-ply and N95 masks, surgical gowns and drapes, IV sets, cannulas, bandages, cotton, and high-turnover clinical disposables.'],
+['MED',6,'Hospital Cleaning, Disinfectants & Hygiene','spray','Hospital-grade surface and floor disinfectants, hand rubs, sterilization solutions, bio-medical waste segregation bins, and clinical infection-control hygiene supplies.'],
+['MED',7,'Patient Care & Mobility Equipment','wheel','Folding and heavy-duty wheelchairs, ambulance and ward stretchers, patient walkers, crutches, air mattresses, bedside rails, and patient-care mobility accessories.'],
+['MED',8,'Healthcare & Pharmaceutical Supplies','shield','Institutional healthcare products, pharmaceutical supplies, first-aid kits, and essential clinical stock requisitions for dispensaries and medical wards.'],
+['MED',9,'General Hospital, Housekeeping & Linen','sofa','Hospital electrical fittings, administrative IT hardware, reception/office furniture, institutional housekeeping tools, hospital bedsheets/patient linen, and general facility requirements.'],
+['TRD',1,'IT Hardware & Office Electronics','laptop','Enterprise desktop computers, business laptops, laser/inkjet printers, scanners, multimedia projectors, interactive smart boards, UPS units, and office IT peripherals.'],
+['TRD',2,'CCTV Surveillance & Networking','cam','IP and HD CCTV cameras, NVR/DVR recording systems, network switches, routers, racks, structured CAT6/fiber cabling, and campus/office security infrastructure.'],
+['TRD',3,'Electrical & Power Accessories','bolt','Commercial wires and cables, LED indoor/outdoor lighting, switchgear, MCBs, distribution boards, fans, and institutional electrical maintenance supplies.'],
+['TRD',4,'Workplace & Industrial Safety Gear','helmet','Personal protective equipment (helmets, safety shoes, reflective jackets, goggles, ear protection), fire safety accessories, workplace signage, and site compliance gear.'],
+['TRD',5,'Commercial Cleaning & Sanitization','drop','Bulk industrial and office cleaning chemicals, floor scrubbers/mops, hand sanitizers, surface disinfectants, and facility hygiene maintenance products.'],
+['TRD',6,'Waste Bins & Segregation Containers','bin','Commercial indoor/outdoor dustbins, wheeled garbage containers, color-coded dry/wet waste segregation bins, and municipal/campus sanitation receptacles.'],
+['TRD',7,'Housekeeping, Washroom & Linen','spray','Tissue dispensers, paper towels, soap dispensers, air fresheners, housekeeping trolleys, commercial linen, and daily facility upkeep consumables.'],
+['TRD',8,'Commercial & Office Furniture','chair','Modular office workstations, executive and task chairs, conference tables, visitor seating, steel almirahs, filing cabinets, and heavy-duty storage racks.'],
+['TRD',9,'Custom Sourcing & General Trading','more','Bespoke multi-item procurement, non-standard tender BOQ items, specialized project supplies, and tailored commercial trading across India.']
+].map(function(c){var d=DIV[c[0]];return {div:c[0],n:c[1],code:d.code+'-'+(c[1]<10?'0':'')+c[1],title:c[2],icon:c[3],desc:c[4],color:d.color}});
+
+var CAPS=[['gavel','Government E-Tendering'],['star','GeM Supply'],['cart','Institutional Procurement'],['boxes','Bulk Sourcing'],['doc','Annual Rate Contracts'],['shield','Quality-Assured Sourcing'],['truck','Pan-India Logistics'],['handshake','Multi-Category Trading']];
+var STRENGTHS=[['boxes','Single-Vendor Multi-Category Consolidation','Classroom furniture, lab apparatus, hospital beds, disposables, IT, safety gear and housekeeping under one coordination.'],
+['target','Extensive Cross-Sector Product Depth','Twenty-six structured supply lines across Education, Healthcare, IT, Electricals, Safety, Hygiene and Trading.'],
+['cart','Competitive Volume & Tender Pricing','Direct upstream sourcing suited to L1 tender bidding, rate contracts and high-volume requisitions.'],
+['shield','Quality-Assured Sourcing Protocol','Vetted against technical specifications, durability benchmarks and safety expectations prior to dispatch.'],
+['building','Scalable Bulk Procurement Capacity','Departmental orders to full-campus or multi-ward turnkey rollouts without supply bottlenecks.'],
+['truck','Pan-India Supply & Distribution Network','Vendor and freight alliances for scheduled deliveries to offices, schools, colleges and hospitals nationwide.'],
+['clock','Schedule-Adherent Delivery Execution','Dispatch tracking aligned with academic sessions, hospital commissioning and tender windows.'],
+['gavel','Dedicated Tender & Institutional Desk','Help with BOQ mapping, specification matching, compliance documents and quotation formatting.'],
+['handshake','End-to-End Accountability','One point of responsibility from scoping and quality verification to transit and post-delivery support.']];
+var CHAN=[['gavel','Government E-Tenders','Participation in published Central/State tender portals with itemized BOQ pricing, technical compliance sheets, and scheduled lot fulfillment.','Government departments, PSUs, state education & health directorates'],
+['star','GeM Procurement','Fulfillment aligned with GeM catalog parameters, bid specifications, and institutional consignee delivery rules.','Central/State government offices, public schools, government hospitals'],
+['monitor','E-Procurement Portals','Structured bidding and vendor registration support across state-level and institutional electronic procurement platforms.','Universities, municipal corporations, public utilities'],
+['doc','Rate Contracts','Pre-agreed unit pricing over a defined validity period enabling fast, repeat call-off orders without re-tendering.','Hospital chains, school groups, multi-site corporates'],
+['boxes','Institutional Procurement','Committee-approved comparative quotations, sample evaluations, and milestone-based campus or ward outfitting.','Private schools, colleges, medical colleges, trusts'],
+['cart','Bulk Orders','Volume-discounted consolidated shipments for annual restocking, new facility commissioning, or multi-unit expansion.','All institutional and commercial buyers'],
+['handshake','Direct Purchase','Rapid quotation-to-purchase-order execution for urgent operational needs, departmental upgrades, or spot requirements.','Clinics, nursing homes, offices, facility managers'],
+['truck','Regular / Recurring Supply','Scheduled monthly or quarterly replenishment of high-turnover consumables, cleaning agents, stationery, and medical disposables.','Hospitals, diagnostic labs, schools, corporate facilities']];
+var STAGES=[['Requirement & BOQ Intake','Detailed review of buyer inquiry, tender schedule, GeM technical parameters, item quantities, delivery locations, and target timelines.'],
+['Specification & Source Mapping','Identification of vetted manufacturers and authorized supply partners matching technical tolerances, material grades, and institutional budgets.'],
+['Commercial Quotation & Compliance','Transparent, itemized quotations detailing unit rates, applicable taxes, packaging standards, warranty/support terms, and dispatch lead times.'],
+['Order Confirmation & Allocation','On PO or tender award, inventory allocation or manufacturing scheduling is locked in with milestone tracking per line item.'],
+['Pre-Dispatch Quality & Lot Check','Physical verification of product finish, model numbers, accessory completeness, batch integrity, and transit-safe protective packaging.'],
+['Pan-India Logistics & Handover','Coordinated freight dispatch with delivery challans, tax invoices, and consignee tracking through doorstep handover and acknowledgement.']];
+var SECT=[['Government & Public Sector','building','Central & State Government Departments, Ministries, Municipal Bodies, Public Sector Undertakings (PSUs), Autonomous Boards & Research Agencies','E-Tenders, GeM orders, office infrastructure, IT peripherals, electricals, safety gear, sanitation & general trading items','linear-gradient(135deg,#7a5a2f,#1c3a6e)'],
+['School & Higher Education','cap','Government Schools, Private & Public K–12 Schools, CBSE/ICSE/State Board Campuses, Colleges, Universities, Polytechnics & Training Institutes','Classroom furniture, smart boards, science labs, sports & playground gear, library setups, books, stationery & hygiene','linear-gradient(135deg,#2c6e49,#123a7a)'],
+['Healthcare & Medical','plus','Government Hospitals, Private Multi-Specialty Hospitals, Clinics, Nursing Homes, Diagnostic Centers, Medical Colleges & Primary Health Centers','Hospital & ward furniture, diagnostic & patient monitoring devices, OT/surgical instruments, disposables, mobility aids & disinfectants','linear-gradient(135deg,#17a2b8,#0b2a5b)'],
+['Corporate & Enterprise','building','Corporate Offices, IT/ITES Campuses, Warehouses, Manufacturing Facilities, Hospitality Groups, NGOs & Private Organizations','Workstation furniture, IT & CCTV systems, workplace PPE/safety, housekeeping & washroom consumables, and custom bulk orders','linear-gradient(135deg,#3b78c8,#0a2655)']];
+var ZONES=[['North & NCR Hub','Delhi NCR, Haryana, Uttar Pradesh, Punjab, Rajasthan, Uttarakhand, Himachal Pradesh, Jammu & Kashmir, Ladakh, Chandigarh','Direct dedicated surface vehicles, same/next-day regional dispatch, and express parcel freight'],
+['West & Central India','Maharashtra, Gujarat, Madhya Pradesh, Chhattisgarh, Goa, Dadra & Nagar Haveli and Daman & Diu','Full-truckload (FTL), part-truckload (PTL) surface corridors, and priority air cargo for clinical/IT gear'],
+['East & North-East India','West Bengal, Bihar, Jharkhand, Odisha, Assam, Meghalaya, Tripura, Manipur, Nagaland, Arunachal Pradesh, Mizoram, Sikkim','Multi-modal rail/surface freight, regional hub consolidation, and moisture-protected institutional crating'],
+['South India & Islands','Karnataka, Tamil Nadu, Telangana, Andhra Pradesh, Kerala, Puducherry, Andaman & Nicobar Islands, Lakshadweep','Scheduled national surface line-haul, air freight for urgent medical/lab instruments, and port-linked logistics']];
+var SCEN=[['New Academic Block Commissioning','VRX-EDU-01 (Desks/Benches), VRX-EDU-04 (Science Labs), VRX-EDU-05 (Smart Boards & CCTV), VRX-EDU-07 (Hygiene)','Single tender/PO coordination, synchronized arrival prior to term start, and unified warranty/billing records.'],
+['District / Private Hospital Wing Expansion','VRX-MED-01 (Ward Beds & Trolleys), VRX-MED-02 (Monitors & ECG), VRX-MED-05 (Disposables), VRX-MED-09 (Linen & Housekeeping)','Eliminates coordination gaps between clinical equipment vendors and ward furniture/consumable suppliers.'],
+['Government Department Annual Rate Contract','VRX-TRD-01 (IT & Printers), VRX-TRD-03 (Electricals), VRX-TRD-05 (Cleaning), VRX-TRD-08 (Office Furniture)','Locked annual unit pricing, rapid call-off fulfillment, and consistent specification adherence across branches.'],
+['Industrial & Corporate Facility Setup','VRX-TRD-02 (CCTV & Networking), VRX-TRD-04 (Workplace Safety PPE), VRX-TRD-06 (Waste Segregation Bins)','Turnkey compliance with workplace safety, surveillance, and sanitation norms under one vendor account.']];
+
+/* ---------- illustrations ---------- */
+function logoMark(){return '<svg viewBox="0 0 48 40" aria-hidden="true"><path d="M2 4h11l11 24L35 4h11L29 36h-10z" fill="#1d5fb4"/><path d="M13 4l11 24 5-8-6-16z" fill="#f5b731"/><path d="M24 28l5-8 4 8-4 8z" fill="#0b2a5b" opacity=".55"/></svg>'}
+function IMG(n,alt,pri){return '<img class="fd" src="img/'+n+'.jpg" alt="'+(alt||'')+'" decoding="async"'+(pri?' fetchpriority="high"':'')+' onload="this.classList.add(\'ld\')" onerror="this.classList.add(\'ld\')">'}
+function sceneParliament(){return IMG('hero-parliament','Parliament House, New Delhi',1)}
+function sceneWarehouse(){return IMG('warehouse','Warehouse racking with forklift')}
+function sceneTower(){return IMG('about-hero-tower','Corporate glass office building')}
+function sceneOffice(){return IMG('proc-hero','Signing a procurement document')}
+function sceneRack(){return IMG('prod-hero','Stocked warehouse racks')}
+function india(c){return '<svg class="map" viewBox="0 0 190 250" aria-label="Schematic map of India with delivery hubs"><path d="M46.5 5.1 L62.0 14.1 L74.4 23.0 L71.9 33.3 L81.8 46.1 L86.8 49.9 L83.1 57.6 L105.4 66.6 L130.2 67.8 L135.8 62.7 L131.4 71.7 L141.4 71.0 L155.0 64.0 L173.6 56.3 L187.2 61.4 L179.8 69.1 L170.5 79.4 L163.7 88.3 L158.7 97.3 L156.2 88.3 L148.8 80.6 L140.7 79.4 L133.9 75.5 L132.1 87.0 L136.4 101.1 L124.6 103.7 L121.5 112.6 L111.6 117.1 L99.2 129.3 L90.5 138.2 L82.5 145.9 L81.8 158.7 L79.4 171.5 L75.6 177.9 L69.4 186.9 L65.1 190.1 L58.9 180.5 L53.3 165.1 L47.1 148.5 L40.9 129.9 L36.0 116.5 L35.3 107.5 L22.3 108.8 L12.4 99.2 L19.8 92.8 L9.3 90.2 L8.7 85.1 L21.7 78.1 L26.0 64.0 L18.6 62.7 L22.3 52.5 L34.7 42.2 L47.1 35.8 L43.4 24.3 L46.5 5.1Z" fill="'+(c||'#9cc4f2')+'" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/><circle cx="63.2" cy="58.9" r="4" fill="#1d5fb4" opacity=".5"><animate attributeName="r" values="4;11;4" dur="2.6s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;0;.5" dur="2.6s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="36.6" cy="119.7" r="4" fill="#1d5fb4" opacity=".5"><animate attributeName="r" values="4;11;4" dur="2.6s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;0;.5" dur="2.6s" begin="0.3s" repeatCount="indefinite"/></circle><circle cx="132.7" cy="97.3" r="4" fill="#1d5fb4" opacity=".5"><animate attributeName="r" values="4;11;4" dur="2.6s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;0;.5" dur="2.6s" begin="0.6s" repeatCount="indefinite"/></circle><circle cx="82.5" cy="158.1" r="4" fill="#1d5fb4" opacity=".5"><animate attributeName="r" values="4;11;4" dur="2.6s" begin="0.9s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;0;.5" dur="2.6s" begin="0.9s" repeatCount="indefinite"/></circle><circle cx="65.7" cy="158.7" r="4" fill="#1d5fb4" opacity=".5"><animate attributeName="r" values="4;11;4" dur="2.6s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;0;.5" dur="2.6s" begin="1.2s" repeatCount="indefinite"/></circle><circle cx="71.3" cy="130.6" r="4" fill="#1d5fb4" opacity=".5"><animate attributeName="r" values="4;11;4" dur="2.6s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;0;.5" dur="2.6s" begin="1.5s" repeatCount="indefinite"/></circle><circle cx="153.1" cy="74.2" r="4" fill="#1d5fb4" opacity=".5"><animate attributeName="r" values="4;11;4" dur="2.6s" begin="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;0;.5" dur="2.6s" begin="1.8s" repeatCount="indefinite"/></circle><circle cx="54.6" cy="69.8" r="4" fill="#1d5fb4" opacity=".5"><animate attributeName="r" values="4;11;4" dur="2.6s" begin="2.1s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;0;.5" dur="2.6s" begin="2.1s" repeatCount="indefinite"/></circle><circle cx="34.7" cy="94.7" r="4" fill="#1d5fb4" opacity=".5"><animate attributeName="r" values="4;11;4" dur="2.6s" begin="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;0;.5" dur="2.6s" begin="2.4s" repeatCount="indefinite"/></circle><circle cx="63.2" cy="58.9" r="3.6" fill="#0b2a5b" stroke="#fff" stroke-width="1.2"/><circle cx="36.6" cy="119.7" r="3.6" fill="#0b2a5b" stroke="#fff" stroke-width="1.2"/><circle cx="132.7" cy="97.3" r="3.6" fill="#0b2a5b" stroke="#fff" stroke-width="1.2"/><circle cx="82.5" cy="158.1" r="3.6" fill="#0b2a5b" stroke="#fff" stroke-width="1.2"/><circle cx="65.7" cy="158.7" r="3.6" fill="#0b2a5b" stroke="#fff" stroke-width="1.2"/><circle cx="71.3" cy="130.6" r="3.6" fill="#0b2a5b" stroke="#fff" stroke-width="1.2"/><circle cx="153.1" cy="74.2" r="3.6" fill="#0b2a5b" stroke="#fff" stroke-width="1.2"/><circle cx="54.6" cy="69.8" r="3.6" fill="#0b2a5b" stroke="#fff" stroke-width="1.2"/><circle cx="34.7" cy="94.7" r="3.6" fill="#0b2a5b" stroke="#fff" stroke-width="1.2"/><text x="33.2" y="49.9" font-size="8" font-family="Arial" font-weight="700" fill="#0b2a5b">Delhi HQ</text></svg>'}
+var CATIMG={'EDU-01':'c-classroom','EDU-02':'c-sports','EDU-03':'c-office','EDU-04':'c-lab','EDU-05':'c-it','EDU-06':'c-sports','EDU-07':'c-hygiene','EDU-08':'c-office','MED-01':'c-beds','MED-02':'div-med','MED-03':'c-lab','MED-04':'div-med','MED-05':'c-disp','MED-06':'c-hygiene','MED-07':'c-beds','MED-08':'c-disp','MED-09':'div-med','TRD-01':'c-it','TRD-02':'c-elec','TRD-03':'c-elec','TRD-04':'c-safety','TRD-05':'c-hygiene','TRD-06':'c-more','TRD-07':'c-hygiene','TRD-08':'c-classroom','TRD-09':'c-more'};
+var DIVIMG={EDU:'div-edu',MED:'div-med',TRD:'div-trd'};
+var INDIMG=['ind-gov','ind-edu','ind-med','ind-corp'];
+
+/* ---------- shared pieces ---------- */
+function hero(title,sub,crumb,scene){
+  return '<section class="pagehero"><div class="scene">'+scene+'</div><div class="wrap in"><div class="crumbs"><a href="#home">Home</a><span>›</span><span>'+crumb+'</span></div><h1>'+title+'</h1><p>'+sub+'</p></div></section>'}
+function cta(title,text,scene){return '<div class="wrap" style="padding-block:0 48px"><div class="banner"><div><h3>'+title+'</h3><p>'+text+'</p></div><a class="btn line" href="#contact">Request a Quotation '+ic('arrow')+'</a></div></div>'}
+function stepsHtml(){return '<div class="steps">'+STAGES.map(function(s,i){return '<div class="step"><i>0'+(i+1)+'</i>'+s[0]+'</div>'}).join('')+'</div>'}
+function tbl(head,rows){return '<div class="tw"><table><thead><tr>'+head.map(function(h){return '<th>'+h+'</th>'}).join('')+'</tr></thead><tbody>'+rows.map(function(r){return '<tr>'+r.map(function(c){return '<td>'+c+'</td>'}).join('')+'</tr>'}).join('')+'</tbody></table></div>'}
+
+/* ---------- pages ---------- */
+var state={div:'ALL',q:'',pre:''};
+var PAGES={};
+PAGES.home=function(){
+  return '<section class="hero"><div class="scene">'+sceneParliament()+'</div><div class="wrap in"><div class="eyebrow">V Raxxo India</div><h1>One Partner. Multiple Supply Requirements.</h1><p class="lead">Your trusted institutional procurement partner for Government, Education, Healthcare and Corporate sectors across India.</p><div class="cta"><a class="btn amber" href="#contact">Request a Quotation '+ic('arrow')+'</a><a class="btn ghost" href="#procurement">Explore Our Capabilities</a></div></div>'
+  +'<div class="wrap"><div class="strip"><a href="#industries">'+ic('gavel')+'<span>Government<br>Procurement</span></a><a href="#industries">'+ic('cap')+'<span>Educational<br>Institutions</span></a><a href="#industries">'+ic('plus')+'<span>Healthcare<br>Institutions</span></a><a href="#industries">'+ic('building')+'<span>Corporate<br>Enterprises</span></a></div></div></section>'
+  +'<section class="s"><div class="wrap about"><div class="pic">'+sceneWarehouse()+'</div><div><div class="eyebrow" style="color:var(--muted);font-size:12px">About V Raxxo India</div><h2>A Single-Window Procurement and Supply Partner</h2><p><b>V Raxxo India</b> is a professionally managed Pan-India procurement and trading enterprise, offering quality-assured products, competitive pricing and reliable delivery across India.</p><a class="btn navy" href="#about">Know More '+ic('arrow')+'</a></div>'
+  +'<div class="stats"><div class="stat">'+ic('boxes')+'<div><b data-count="26">26</b><span>Product Categories</span></div></div><div class="stat">'+ic('pin')+'<div><b>Pan-India</b><span>Supply Network</span></div></div><div class="stat">'+ic('shield')+'<div><b>Quality Assured</b><span>Sourcing</span></div></div><div class="stat">'+ic('handshake')+'<div><b>Trusted Partner</b></div></div></div></div></section>'
+  +'<section class="s" style="padding-top:8px"><div class="wrap"><h2 class="h2 hl">Our Core Capabilities</h2><div class="caps" style="margin-top:14px">'+CAPS.map(function(c){return '<a class="cap" href="#procurement" style="text-decoration:none">'+ic(c[0])+c[1]+'</a>'}).join('')+'</div></div></section>'
+  +'<section class="s" style="padding-top:8px"><div class="wrap"><div class="catbar"><div><h2 class="h2 hl">Product & Category Catalogue</h2><p class="sub flat" style="margin:0">Discover our comprehensive range across 3 specialised divisions</p></div><form class="search" id="hsearch" role="search"><input id="hq" type="search" placeholder="Search for products..." aria-label="Search products"><button aria-label="Search">'+ic('search')+'</button></form></div><div class="divs" style="margin-top:14px">'
+  +['EDU','MED','TRD'].map(function(k){var d=DIV[k];return '<a class="div" style="--c:'+d.color+'" href="#products-'+k.toLowerCase()+'"><div class="ph">'+IMG(DIVIMG[k],d.code)+'</div><div class="tx"><h3>'+d.code+'</h3><span>'+d.short+'</span><em>Explore Categories →</em></div></a>'}).join('')+'</div></div></section>'
+  +'<section class="s" style="padding-top:8px"><div class="wrap"><h2 class="h2 hl">Industries We Serve</h2><div class="inds" style="margin-top:14px">'+SECT.map(function(s,i){return '<a class="ind" style="--g:'+s[4]+'" href="#industries">'+IMG(INDIMG[i],s[0])+'<span>'+s[0].replace(' & ',' &<br>')+'</span><span class="go">'+ic('arrow')+'</span></a>'}).join('')+'</div></div></section>'
+  +'<section class="s" style="padding-top:8px"><div class="wrap"><h2 class="h2 hl">Our Procurement Process</h2><div style="margin-top:18px">'+stepsHtml()+'</div></div></section>'
+  +'<section class="s" style="padding-top:8px"><div class="wrap duo"><div class="logi"><div><h2>Nationwide Logistics</h2><h4>Reliable supply across India</h4><p>From metro cities to remote regions, we ensure timely and efficient delivery across all states and union territories.</p><a class="btn navy" href="#logistics">View Coverage '+ic('arrow')+'</a></div>'+india()+'</div><div class="rfq"><div class="tower">'+sceneTower()+'</div><h2>Request for Quotation</h2><p>Tell us about your requirements and our team will get back to you promptly.</p><div><a class="btn line" href="#contact">Start Enquiry '+ic('arrow')+'</a></div></div></div></section>'};
+
+PAGES.about=function(){
+  return hero('About V Raxxo India','Your trusted institutional procurement and supply partner across India.','About Us',sceneTower())
+  +'<section class="s"><div class="wrap who"><div><h2 class="h2 hl">Who We Are</h2><div style="margin:14px 0 0 38px"><p><b>V Raxxo India</b> (also known as VRaxxo India and V-Raxxo India) is a professionally managed Pan-India procurement, trading and institutional supply enterprise headquartered in New Delhi, dedicated to simplifying institutional purchasing for government, education, healthcare and corporate sectors.</p><p>Rather than coordinating dozens of fragmented single-line vendors, institutional teams get one single-window procurement partner: from BOQ interpretation and specification mapping to manufacturer sourcing, pre-dispatch quality verification, packaging compliance and nationwide freight.</p><a class="btn navy" href="#procurement">Our Procurement Solutions '+ic('arrow')+'</a></div></div><div class="pic">'+IMG('who-building','V Raxxo India office building')+'</div></div></section>'
+  +'<section class="s tint"><div class="wrap"><h2 class="h2 hl">Our Core Strengths</h2><p class="sub">Nine strengths built for high-accountability buyers.</p><div class="grid g3">'+STRENGTHS.map(function(s){return '<div class="tile row">'+ic(s[0])+'<div><h4>'+s[1]+'</h4><p>'+s[2]+'</p></div></div>'}).join('')+'</div></div></section>'
+  +'<section class="s"><div class="wrap"><div class="mv"><div class="mvc" style="--bgimg:url(img/mission-shake.jpg)"><h3>'+ic('target')+'Our Mission</h3><p>To be the most reliable and efficient procurement partner for institutions across India, enabling better access to quality products and services.</p></div><div class="mvc alt" style="--bgimg:url(img/vision-parl.jpg)"><h3>'+ic('eye')+'Our Vision</h3><p>To set new benchmarks in institutional procurement through integrity, innovation and service excellence.</p></div></div>'
+  +'<div class="reach" style="margin-top:30px"><div><h2 class="h2 hl" style="margin-bottom:8px">Our Reach</h2><p style="color:var(--muted);max-width:460px;margin-left:38px">Serving government, educational, healthcare and corporate clients across all states and union territories, from metro cities to Tier-2 and Tier-3 institutional campuses.</p></div>'+india()+'<a class="btn navy" href="#logistics">Explore Our Capabilities '+ic('arrow')+'</a></div></div></section>'};
+
+PAGES.products=function(){
+  var tabs=[['ALL','All'],['EDU','VRX-EDU'],['MED','VRX-MED'],['TRD','VRX-TRD']];
+  return hero('Our Product Portfolio','26 Categories. 3 Divisions. One Trusted Partner.','Products & Categories',sceneRack())
+  +'<section class="s"><div class="wrap"><div class="dcards">'+['EDU','MED','TRD'].map(function(k){var d=DIV[k];return '<button class="dcard" data-d="'+k+'">'+ic(d.icon)+'<h4>'+d.code+'</h4><small>'+d.short+'</small><u>'+d.n+' Categories →</u></button>'}).join('')+'</div>'
+  +'<div class="catbar"><h2 class="h2 hl">Browse Our Categories</h2><form class="search" id="psearch" role="search"><input id="pq" type="search" placeholder="Search products..." aria-label="Search products"><button type="submit" aria-label="Search">'+ic('search')+'</button></form></div>'
+  +'<div class="tabs" id="tabs" style="margin-top:12px">'+tabs.map(function(t){return '<button class="tab" data-d="'+t[0]+'">'+t[1]+'</button>'}).join('')+'</div><div class="cats" id="cats"></div>'
+  +'<div class="banner"><div><h3>Need a specific product?</h3><p>Get in touch with our team for tailored procurement solutions.</p></div><a class="btn line" href="#contact">Request a Quotation '+ic('arrow')+'</a></div></div></section>'};
+
+var shownCodes={};
+function drawCats(animateNew){
+  var q=state.q.trim().toLowerCase();
+  var list=CATS.filter(function(c){return (state.div==='ALL'||c.div===state.div)&&(!q||(c.title+' '+c.desc+' '+c.code).toLowerCase().indexOf(q)>-1)});
+  var el=document.getElementById('cats');if(!el)return;
+  var nextShown={};
+  el.innerHTML=list.length?list.map(function(c,idx){
+    nextShown[c.code]=true;
+    var isNew=animateNew&&!shownCodes[c.code];
+    return '<button class="cat'+(isNew?' new':'')+'" style="--c:'+c.color+(isNew?';--d:'+(idx*28)+'ms':'')+'" data-code="'+c.code+'"><div class="ph">'+IMG(CATIMG[c.code.slice(4)],c.title)+'<code>'+c.code+'</code></div><div class="t"><span>'+c.title+'</span>'+ic('arrow')+'</div></button>';
+  }).join(''):'<div class="empty pop">No categories match “'+q.replace(/[<>&]/g,'')+'”. Try another word, or ask our desk for a custom sourcing quote under VRX-TRD-09.</div>';
+  shownCodes=nextShown;
+  document.querySelectorAll('#tabs .tab,.dcard').forEach(function(b){b.classList.toggle('on',b.dataset.d===state.div)});
+}
+function openModal(code){
+  var c=CATS.filter(function(x){return x.code===code})[0];if(!c)return;
+  var d=DIV[c.div];
+  var m=document.getElementById('modalRoot');
+  m.innerHTML='<div class="modal" role="dialog" aria-modal="true" aria-label="'+c.title+'"><div class="box" style="--c:'+c.color+'"><div class="top"><img class="mph" src="img/'+CATIMG[c.code.slice(4)]+'.jpg" alt=""><div><code>'+c.code+' · '+d.name+'</code><h3>'+c.title+'</h3></div></div><div class="bd"><p><b>Product coverage</b><br>'+c.desc+'</p><div class="acts"><button class="btn navy" id="mq">Request quotation for this '+ic('arrow')+'</button><button class="btn line2" style="border:1.5px solid var(--line)" id="mc">Close</button></div></div></div></div>';
+  var close=function(){
+    var modalEl=m.querySelector('.modal');
+    if(!modalEl)return;
+    modalEl.classList.add('closing');
+    setTimeout(function(){m.innerHTML=''},190);
+    document.removeEventListener('keydown',esc);
+  };
+  var esc=function(e){if(e.key==='Escape')close()};
+  document.addEventListener('keydown',esc);
+  m.querySelector('.modal').addEventListener('click',function(e){if(e.target===this)close()});
+  document.getElementById('mc').onclick=close;document.getElementById('mc').focus();
+  document.getElementById('mq').onclick=function(){state.pre=c.code;close();location.hash='#contact'};
+}
+
+PAGES.procurement=function(){
+  return hero('Procurement Solutions','Flexible procurement options for institutional buyers across India.','Procurement Solutions',sceneOffice())
+  +'<section class="s"><div class="wrap"><h2 class="h2 hl">Our Procurement Channels</h2><p class="sub">Eight engagement options to suit your institutional requirements.</p><div class="chan">'+CHAN.map(function(c){return '<div class="tile">'+'<h4>'+ic(c[0])+c[1]+'</h4><p>'+c[2]+'</p><small>Best suited for: '+c[3]+'</small></div>'}).join('')+'</div></div></section>'
+  +'<section class="s tint"><div class="wrap exp"><div class="pic">'+IMG('proc-expert','Government building')+'</div><div><h2 class="h2 hl">Government & Institutional Procurement Expertise</h2><p style="margin-left:38px">From GeM orders to government e-tenders, we provide end-to-end support for your procurement needs, with a dedicated tender desk for BOQ mapping, specification matching, compliance documentation and structured quotation formatting.</p><a class="btn navy" style="margin-left:38px" href="#contact">Talk to the Tender Desk '+ic('arrow')+'</a></div></div></section>'
+  +'<section class="s"><div class="wrap"><h2 class="h2 hl">Representative Procurement Scenarios</h2><p class="sub">How multi-category engagements come together under one vendor.</p>'+tbl(['Engagement Scenario','Combined Catalog Lines','Operational Benefit to Buyer'],SCEN)+'</div></section>'
+  +'<section class="s tint"><div class="wrap"><h2 class="h2 hl">Our Quality Assurance Process</h2><p class="sub">A structured process to ensure quality, compliance and timely delivery.</p><div style="margin-top:8px">'+stepsHtml()+'</div><p style="margin-top:22px"><a class="btn navy" href="#quality">See the full lifecycle '+ic('arrow')+'</a></p></div></section>'
+  +cta('Partner with V Raxxo India','Get reliable procurement support for your institution.')};
+
+PAGES.industries=function(){
+  return hero('Industries We Serve','Sector-appropriate specifications, packaging and documentation for every buyer.','Industries We Serve',sceneParliament())
+  +'<section class="s"><div class="wrap"><div class="inds" style="margin-bottom:30px">'+SECT.map(function(s,i){return '<div class="ind" style="--g:'+s[4]+'">'+IMG(INDIMG[i],s[0])+'<span>'+s[0]+'</span></div>'}).join('')+'</div><h2 class="h2 hl">Sector Coverage</h2><p class="sub">Representative institutions served and primary procurement focus.</p>'+tbl(['Client Sector','Representative Institutions Served','Primary Procurement Focus'],SECT.map(function(s){return [s[0],s[2],s[3]]}))+'</div></section>'
+  +cta('Buying for your institution?','Share your requirement and we will respond with an itemized quotation.')};
+
+PAGES.quality=function(){
+  return hero('Quality & Logistics','Verified before dispatch. Delivered across every state and union territory.','Quality & Logistics',sceneRack())
+  +'<section class="s"><div class="wrap"><h2 class="h2 hl">End-to-End Procurement & Quality Lifecycle</h2><p class="sub">Every tender, institutional PO and bulk order follows a six-stage protocol.</p>'+tbl(['Stage','Process Milestone','Operational Activities & Quality Controls'],STAGES.map(function(s,i){return ['<code class="c">STAGE 0'+(i+1)+'</code>',s[0],s[1]]}))+'</div></section>'
+  +'<section class="s tint"><div class="wrap"><h2 class="h2 hl">Turnaround Benchmarks</h2><p class="sub">Timelines depend on fabrication needs and consignee distance.</p><div class="bench"><div class="tile"><b>Focused single-line inquiries</b><p>Quotation within the same or next business day; rapid dispatch for ready-stock consumables, stationery and standard hardware.</p></div><div class="tile"><b>Multi-category requisitions (2–4 lines)</b><p>Unified itemized quotation within 24 business hours, with synchronized multi-line dispatch planning.</p></div><div class="tile"><b>Turnkey institutional & tender BOQs (5+ lines)</b><p>Technical-commercial proposal within 24–48 business hours, with phased delivery aligned to site readiness.</p></div></div></div></section>'
+  +'<section class="s" id="logistics"><div class="wrap"><div class="reach" style="margin-bottom:22px"><div><h2 class="h2 hl">Pan-India Logistics & Distribution</h2><p style="color:var(--muted);max-width:560px;margin:6px 0 0 38px">Operating from New Delhi gives direct connectivity to national highways, rail freight terminals, air cargo hubs and North India’s industrial manufacturing belts.</p></div>'+india()+'</div>'+tbl(['Geographic Zone','Key States & Territories Covered','Logistics & Fulfillment Mode'],ZONES)+'</div></section>'
+  +cta('Plan your delivery','Tell us the consignee locations and delivery window.')};
+
+PAGES.contact=function(){
+  var opts=CATS.map(function(c){return '<option value="'+c.code+'">'+c.code+' – '+c.title+'</option>'}).join('');
+  return hero('Contact Us','Send your BOQ or enquiry to our New Delhi procurement desk.','Contact Us',sceneTower())
+  +'<section class="s"><div class="wrap cgrid"><div id="formCol"><h2 class="h2 hl">Request a Quotation</h2><p class="sub">Include the details below so we can return an accurate, compliant proposal on the first pass.</p>'
+  +'<form class="f" id="rfq" novalidate><div class="row2"><label for="f-name">Contact person<input id="f-name" required autocomplete="name"></label><label for="f-org">Institution / company<input id="f-org" required autocomplete="organization"></label></div>'
+  +'<div class="row2"><label for="f-mail">Email<input id="f-mail" type="email" required autocomplete="email"></label><label for="f-tel">Phone<input id="f-tel" type="tel" required autocomplete="tel"></label></div>'
+  +'<div class="row2"><label for="f-chan">Procurement channel<select id="f-chan">'+CHAN.map(function(c){return '<option>'+c[1]+'</option>'}).join('')+'</select></label><label for="f-pin">Consignee PIN code<input id="f-pin" inputmode="numeric" maxlength="6" placeholder="e.g. 110008"></label></div>'
+  +'<div><label for="f-cat">Add a catalogue line to your BOQ</label><div class="addrow"><select id="f-cat"><option value="">Select a category…</option>'+opts+'</select><input id="f-qty" type="number" min="1" placeholder="Qty" aria-label="Quantity"><button type="button" class="btn navy" id="addline">Add line</button></div></div>'
+  +'<label for="f-boq">Itemized BOQ & specifications<textarea id="f-boq" rows="6" placeholder="Catalogue codes or item descriptions, technical parameters, material grades and exact quantities."></textarea></label>'
+  +'<label for="f-del">Delivery & schedule expectations<textarea id="f-del" rows="3" placeholder="Target delivery window, single or multi-location drop, unloading or installation notes."></textarea></label>'
+  +'<div class="err" id="ferr" role="alert"></div><button class="btn amber" type="submit" style="justify-content:center">Prepare Enquiry '+ic('arrow')+'</button></form></div>'
+  +'<div><h2 class="h2 hl">Direct Desk</h2><p class="sub">Call or write to the procurement desk.</p><div class="info"><div class="ic">'+ic('pin')+'<div><b>Headquarters & dispatch base</b><span>'+CO.addr+'</span></div></div><div class="ic">'+ic('phone')+'<div><b>Procurement desk</b><span>'+CO.ph1+' / '+CO.ph2+'</span></div></div><div class="ic">'+ic('mail')+'<div><b>Email for BOQs & tenders</b><span>'+CO.mail+'</span></div></div><div class="ic">'+ic('clock')+'<div><b>Business hours</b><span>Monday – Saturday: 10:30 AM – 6:30 PM IST<br>Sunday: Closed</span></div></div></div>'
+  +'<h3 style="margin:28px 0 12px;font-size:17px">What to include in your enquiry</h3><ol class="guide"><li><b>Buyer & institution details:</b> contact person, official name, billing/consignee address with PIN code.</li><li><b>Procurement channel:</b> E-Tender, GeM bid, rate contract, comparative quote, bulk PO or recurring supply.</li><li><b>Itemized BOQ:</b> catalogue codes or descriptions, technical parameters, grades and quantities.</li><li><b>Delivery expectations:</b> target window, drop points and installation notes.</li></ol></div></div></section>'};
+
+/* ---------- render ---------- */
+var NAV=[['home','Home'],['about','About Us'],['products','Products & Categories',[['products','All Categories'],['products-edu','VRX-EDU · Education'],['products-med','VRX-MED · Healthcare'],['products-trd','VRX-TRD · IT, Safety & Trade']]],['industries','Industries We Serve'],['procurement','Procurement Solutions',[['procurement','Procurement Channels'],['quality','Quality Process']]],['quality','Quality & Logistics'],['contact','Contact Us']];
+function buildNav(cur){
+  var h=NAV.map(function(n){
+    var on=(cur===n[0]);
+    if(n[2]){return '<div class="dd"><button class="'+(on?'on':'')+'" aria-haspopup="true">'+n[1]+' <span aria-hidden="true">▾</span></button><div class="menu">'+n[2].map(function(m){return '<a href="#'+m[0]+'">'+m[1]+'</a>'}).join('')+'</div></div>'}
+    return '<a href="#'+n[0]+'" class="'+(on?'on':'')+'">'+n[1]+'</a>'}).join('');
+  h+='<a class="btn navy" href="#contact" style="margin-left:8px;padding:10px 16px">Request a Quotation '+ic('arrow')+'</a><button class="theme" id="theme" aria-label="Toggle theme">'+ic('sun')+'</button>';
+  document.getElementById('nav').innerHTML=h;
+}
+function buildFoot(){
+  document.getElementById('foot').innerHTML='<div class="wrap"><div class="fg"><div><span class="logo"><span>'+logoMark()+'</span>V RAXXO INDIA</span><p>A leading institutional procurement and trading partner across India.</p></div>'
+  +'<div><h5>Quick Links</h5><a href="#home">Home</a><a href="#about">About Us</a><a href="#contact">Contact Us</a></div>'
+  +'<div><h5>Our Divisions</h5><a href="#products-edu">VRX-EDU</a><a href="#products-med">VRX-MED</a><a href="#products-trd">VRX-TRD</a></div>'
+  +'<div><h5>Procurement Solutions</h5><a href="#procurement">E-Tenders</a><a href="#procurement">GeM Procurement</a><a href="#procurement">Rate Contracts</a></div>'
+  +'<div><h5>Contact Us</h5><div class="fc">'+ic('pin')+'<span>'+CO.short+'</span></div><div class="fc">'+ic('phone')+'<span>'+CO.ph1+' / '+CO.ph2+'</span></div><div class="fc">'+ic('mail')+'<span>'+CO.mail+'</span></div></div></div>'
+  +'<div class="fb"><span>© '+new Date().getFullYear()+' V Raxxo India. All Rights Reserved.</span><span>'+CO.hours+'</span></div></div>';
+}
+
+var firstLoad=true;
+function render(){
+  var app=document.getElementById('app');
+  var doSwap=function(){
+    var h=(location.hash||'#home').slice(1),page=h,f=null;
+    if(h.indexOf('products-')===0){page='products';f=h.slice(9).toUpperCase();if(!DIV[f])f='ALL'}
+    if(!PAGES[page])page='home';
+    if(page==='products'&&f)state.div=f; else if(page==='products'&&h==='products')state.div='ALL';
+    shownCodes={};
+    app.innerHTML=PAGES[page]();
+    app.classList.remove('leaving','entering');
+    void app.offsetWidth;
+    app.classList.add('entering');
+    buildNav(page);
+    document.getElementById('nav').classList.remove('show');document.getElementById('burger').setAttribute('aria-expanded','false');
+    document.title='V Raxxo India';
+    bind(page);enhance();
+    if(h==='logistics'){var l=document.getElementById('logistics');if(l)l.scrollIntoView();}else window.scrollTo(0,0);
+    updateScrollEffects();
+  };
+
+  if(firstLoad||matchMedia('(prefers-reduced-motion: reduce)').matches){
+    firstLoad=false;
+    doSwap();
+  }else{
+    app.classList.remove('entering');
+    app.classList.add('leaving');
+    setTimeout(doSwap,170);
+  }
+}
+
+function enhance(){
+  document.querySelectorAll('img.fd').forEach(function(img){
+    if(img.complete)img.classList.add('ld');
+  });
+
+  var groups=document.querySelectorAll('.caps, .divs, .inds, .steps, .grid, .chan, .bench, .info, .stats');
+  groups.forEach(function(g){
+    Array.prototype.forEach.call(g.children,function(child,i){
+      child.style.setProperty('--d',(i*55)+'ms');
+    });
+  });
+
+  var targets=document.querySelectorAll('section.s .wrap > *, .cap, .div, .ind, .tile, .step, .banner, .ic, .stat, .mvc, .steps');
+  targets.forEach(function(e){
+    if(!e.closest('.hero,.pagehero')){
+      e.classList.add('rv');
+    }
+  });
+
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var rvIo=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          rvIo.unobserve(en.target);
+        }
+      });
+    },{threshold:0.06,rootMargin:'0px 0px -20px 0px'});
+    document.querySelectorAll('.rv,.hl,.steps').forEach(function(el){
+      rvIo.observe(el);
+    });
+    requestAnimationFrame(function(){
+      document.querySelectorAll('.rv,.hl,.steps').forEach(function(el){
+        var r=el.getBoundingClientRect();
+        if(r.top<window.innerHeight && r.bottom>0){
+          el.classList.add('in');
+          rvIo.unobserve(el);
+        }
+      });
+    });
+  }else{
+    document.querySelectorAll('.rv,.hl,.steps').forEach(function(el){el.classList.add('in')});
+  }
+
+  var c=document.querySelector('[data-count]');
+  if(c&&!matchMedia('(prefers-reduced-motion: reduce)').matches){var to=+c.dataset.count,t0=null;var io=new IntersectionObserver(function(en){if(en[0].isIntersecting){io.disconnect();requestAnimationFrame(function f(t){t0=t0||t;var p=Math.min((t-t0)/1200,1);c.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})}});io.observe(c)}
+}
+
+var scrollTicking=false;
+function updateScrollEffects(){
+  var header=document.querySelector('header');
+  var doc=document.documentElement;
+  var maxScroll=Math.max(1,doc.scrollHeight-window.innerHeight);
+  var progress=Math.min(1,Math.max(0,window.scrollY/maxScroll));
+  header.classList.toggle('sc',window.scrollY>6);
+  header.style.setProperty('--p',progress.toFixed(4));
+
+  var totop=document.getElementById('totop');
+  if(totop)totop.classList.toggle('show',window.scrollY>360);
+
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var scene=document.querySelector('.hero .scene, .pagehero .scene');
+    if(scene&&window.scrollY<700){
+      scene.style.transform='translate3d(0,'+(window.scrollY*0.14).toFixed(1)+'px,0)';
+    }
+  }
+  scrollTicking=false;
+}
+window.addEventListener('scroll',function(){
+  if(!scrollTicking){
+    scrollTicking=true;
+    requestAnimationFrame(updateScrollEffects);
+  }
+},{passive:true});
+
+function bind(page){
+  var th=document.getElementById('theme');
+  if(th)th.onclick=function(){
+    var r=document.documentElement,d=r.getAttribute('data-theme');
+    var dark=d?d==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
+    r.classList.add('theming');
+    r.setAttribute('data-theme',dark?'light':'dark');
+    setTimeout(function(){r.classList.remove('theming')},420);
+  };
+  var hs=document.getElementById('hsearch');
+  if(hs)hs.onsubmit=function(e){e.preventDefault();state.q=document.getElementById('hq').value;state.div='ALL';location.hash='#products'};
+  if(page==='products'){
+    document.getElementById('pq').value=state.q;
+    drawCats(false);
+    document.getElementById('psearch').onsubmit=function(e){e.preventDefault()};
+    document.getElementById('pq').oninput=function(){state.q=this.value;drawCats(true)};
+    document.querySelectorAll('#tabs .tab,.dcard').forEach(function(b){b.onclick=function(){state.div=b.dataset.d;drawCats(true);if(b.classList.contains('dcard'))document.getElementById('cats').scrollIntoView({behavior:'smooth',block:'start'})}});
+    document.getElementById('cats').onclick=function(e){var b=e.target.closest('.cat');if(b)openModal(b.dataset.code)};
+  }
+  if(page==='contact')bindForm();
+  state.q=page==='products'?state.q:'';
+}
+function bindForm(){
+  var boq=document.getElementById('f-boq');
+  if(state.pre){var c=CATS.filter(function(x){return x.code===state.pre})[0];if(c){boq.value=c.code+' – '+c.title+' – Qty: \n';document.getElementById('f-cat').value=c.code}state.pre=''}
+  document.getElementById('addline').onclick=function(){
+    var v=document.getElementById('f-cat').value,q=document.getElementById('f-qty').value;if(!v)return;
+    var c=CATS.filter(function(x){return x.code===v})[0];
+    boq.value=(boq.value&&!/\n$/.test(boq.value)?boq.value+'\n':boq.value)+c.code+' – '+c.title+' – Qty: '+(q||'')+'\n';
+    document.getElementById('f-cat').value='';document.getElementById('f-qty').value='';
+    boq.classList.remove('flash');void boq.offsetWidth;boq.classList.add('flash');
+  };
+  document.getElementById('rfq').onsubmit=function(e){
+    e.preventDefault();
+    var req=['f-name','f-org','f-mail','f-tel'],bad=[];
+    req.forEach(function(id){var el=document.getElementById(id);var ok=el.value.trim()&&(id!=='f-mail'||/^\S+@\S+\.\S+$/.test(el.value));el.setAttribute('aria-invalid',ok?'false':'true');if(!ok)bad.push(el)});
+    var er=document.getElementById('ferr');
+    if(!boq.value.trim()){boq.setAttribute('aria-invalid','true');bad.push(boq)}else boq.setAttribute('aria-invalid','false');
+    if(bad.length){
+      er.textContent='Please complete the highlighted fields (name, institution, a valid email, phone and your BOQ).';
+      bad.forEach(function(el){el.classList.remove('shake');void el.offsetWidth;el.classList.add('shake')});
+      bad[0].focus();
+      return;
+    }
+    er.textContent='';
+    var d=new Date(),ref='RFQ-'+d.getFullYear()+('0'+(d.getMonth()+1)).slice(-2)+('0'+d.getDate()).slice(-2)+'-'+Math.floor(1000+Math.random()*9000);
+    var g=function(i){return document.getElementById(i).value.trim()};
+    var txt='Request for Quotation '+ref+'\nContact: '+g('f-name')+' ('+g('f-org')+')\nEmail: '+g('f-mail')+' | Phone: '+g('f-tel')+'\nChannel: '+g('f-chan')+(g('f-pin')?' | Consignee PIN: '+g('f-pin'):'')+'\n\nBOQ / Specifications:\n'+g('f-boq')+(g('f-del')?'\n\nDelivery expectations:\n'+g('f-del'):'');
+    var esc=function(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})};
+    document.getElementById('formCol').innerHTML='<div class="ok" id="okbox"><h3>'+ic('check')+'Enquiry ready: '+ref+'</h3><p>This page cannot send email by itself. Copy the text below and email it to <b>'+CO.mail+'</b>, or call the desk on <b>'+CO.ph1+'</b> and quote the reference.</p><pre id="okpre">'+esc(txt)+'</pre><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn navy" id="cp">Copy enquiry text</button><a class="btn amber" href="mailto:'+CO.mail+'?subject='+encodeURIComponent('RFQ '+ref)+'&body='+encodeURIComponent(txt)+'">Open in email app</a><button class="btn" style="border-color:var(--line);color:var(--ink)" id="again">Start another</button></div><small id="cpm" style="color:var(--muted)">The email button may do nothing in some viewers; copying always works.</small></div>';
+    document.getElementById('cp').onclick=function(){
+      var m=document.getElementById('cpm');
+      (navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(function(){m.textContent='Copied to clipboard.'},function(){var r=document.createRange();r.selectNodeContents(document.getElementById('okpre'));var s=getSelection();s.removeAllRanges();s.addRange(r);m.textContent='Text selected. Press Ctrl+C or long-press to copy.'})};
+    document.getElementById('again').onclick=render;
+    document.getElementById('okbox').scrollIntoView({block:'center'});
+  };
+}
+document.getElementById('logoMark').innerHTML=logoMark();
+document.getElementById('burger').onclick=function(){var n=document.getElementById('nav');var s=n.classList.toggle('show');this.setAttribute('aria-expanded',s)};
+document.getElementById('totop').onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};
+buildFoot();
+window.addEventListener('hashchange',render);
+render();
+})();
+</script>
+
+</body></html>
